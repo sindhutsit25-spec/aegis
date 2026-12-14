@@ -1,0 +1,8 @@
+{
+  "name": "aegis-ai/phpmailer-bridge",
+  "description": "PHPMailer SOS email dispatcher for AEGIS AI",
+  "require": {
+    "php": ">=8.0",
+    "phpmailer/phpmailer": "^6.9"
+  }
+}

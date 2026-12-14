@@ -1,0 +1,30 @@
+{
+  "model_type": "RandomForestRegressor (scikit-learn)",
+  "data_origin": "synthetic_prototype_baseline",
+  "is_synthetic_training_data": true,
+  "training_samples": 1440,
+  "validation_samples": 360,
+  "validation_mae": 4.207,
+  "validation_r2": 0.8318,
+  "features": [
+    "street_lighting_score",
+    "night_exposure",
+    "estimated_duration_min",
+    "community_report_density",
+    "verified_hazard_count",
+    "historical_incident_index",
+    "road_class_score",
+    "pedestrian_activity_score"
+  ],
+  "feature_importances": {
+    "street_lighting_score": 0.3192,
+    "night_exposure": 0.1174,
+    "estimated_duration_min": 0.0524,
+    "community_report_density": 0.0917,
+    "verified_hazard_count": 0.0439,
+    "historical_incident_index": 0.0982,
+    "road_class_score": 0.1396,
+    "pedestrian_activity_score": 0.1376
+  },
+  "disclaimer": "Prototype risk scores are predicted by a Random Forest model trained on synthetic baseline data combined with live user-submitted civic safety reports. This model does not guarantee safety."
+}

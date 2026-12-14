@@ -1,0 +1,7 @@
+{
+  "data_origin": "synthetic_prototype_baseline",
+  "is_synthetic": true,
+  "num_samples": 1800,
+  "seed": 42,
+  "note": "Synthetic demonstration dataset for prototype Scikit-learn Random Forest training. Does not represent verified crime statistics."
+}
